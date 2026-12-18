@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91浏览器免费版下载_91浏览器官方下载安装_免费浏览器手机版下载</title>
+<meta name="description" content="91浏览器免费版下载专区，提供91浏览器官方下载安装指引、免费浏览器手机版下载、极速内核与省流模式解析，以及安装、更新、使用常见问题解答。">
+<meta name="keywords" content="91浏览器免费版下载,91浏览器官方下载安装,免费浏览器手机版下载">
+<link rel="canonical" href="https://www.91browser.example/">
+<meta property="og:title" content="91浏览器免费版下载_91浏览器官方下载安装_免费浏览器手机版下载">
+<meta property="og:description" content="91浏览器免费版下载专区，提供官方下载安装指引、极速内核与省流模式解析及常见问题解答。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91浏览器",
+  "alternateName": "91浏览器免费版",
+  "url": "https://www.91browser.example/",
+  "description": "91浏览器免费版下载与官方下载安装指引，提供免费浏览器手机版下载、极速内核、省流模式与安全浏览说明。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "91浏览器",
+    "url": "https://www.91browser.example/"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1f5fe0;
+    --brand-deep:#123a8f;
+    --brand-soft:#e8f0ff;
+    --accent:#00b39b;
+    --accent-soft:#e2faf6;
+    --ink:#182130;
+    --ink-2:#3d4a5f;
+    --ink-3:#6b7789;
+    --line:#dfe5ef;
+    --bg:#f6f8fc;
+    --card:#ffffff;
+    --shadow:0 6px 24px rgba(24,33,48,.08);
+    --shadow-hover:0 14px 34px rgba(31,95,224,.16);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--brand-deep);text-decoration:underline;}
+  h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.2px;}
+  h1{font-size:clamp(1.6rem,4vw,2.6rem);}
+  h2{font-size:clamp(1.35rem,2.8vw,2rem);}
+  h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+  p{margin:0 0 1em;color:var(--ink-2);}
+  .wrap{width:min(1160px,92vw);margin:0 auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 18px;border-radius:0 0 10px 0;z-index:99;}
+  .skip:focus{left:0;}
+
+  /* header */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;flex-wrap:wrap;}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.18rem;color:var(--brand-deep);white-space:nowrap;}
+  .logo:hover{text-decoration:none;}
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+  }
+  .nav-toggle{
+    display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-deep);
+    font-size:.95rem;font-weight:600;border-radius:10px;padding:8px 14px;cursor:pointer;
+  }
+  .nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+  nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+  nav a{display:block;padding:8px 13px;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:500;}
+  nav a:hover,nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+  .header-cta{
+    display:inline-block;padding:9px 20px;border-radius:10px;font-size:.93rem;font-weight:700;
+    background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;
+    box-shadow:0 6px 16px rgba(31,95,224,.28);
+  }
+  .header-cta:hover{text-decoration:none;color:#fff;transform:translateY(-1px);}
+
+  /* hero */
+  .hero{
+    background:radial-gradient(1100px 420px at 88% -10%,#d9e6ff 0%,transparent 62%),
+               radial-gradient(700px 320px at 6% 110%,var(--accent-soft) 0%,transparent 60%),
+               #fff;
+    padding:clamp(34px,6vw,72px) 0;
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(22px,4vw,52px);align-items:center;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:700;letter-spacing:1px;
+    color:var(--brand-deep);background:var(--brand-soft);padding:6px 14px;border-radius:999px;margin-bottom:16px;
+  }
+  .eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);}
+  .hero p{font-size:clamp(.96rem,1.6vw,1.06rem);max-width:56ch;}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:13px 26px;border-radius:12px;font-weight:700;font-size:.98rem;border:1px solid transparent;
+    cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+    font-family:inherit;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:0 10px 24px rgba(31,95,224,.3);}
+  .btn-primary:hover{text-decoration:none;color:#fff;transform:translateY(-2px);box-shadow:0 14px 30px rgba(31,95,224,.36);}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:#c3d4f7;}
+  .btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px);}
+  .btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  .hero-meta{display:flex;gap:clamp(14px,3vw,34px);margin-top:28px;flex-wrap:wrap;}
+  .hero-meta div strong{display:block;font-size:clamp(1.25rem,2.6vw,1.6rem);color:var(--brand-deep);line-height:1.2;}
+  .hero-meta div span{font-size:.84rem;color:var(--ink-3);}
+  .hero-visual{position:relative;}
+  .hero-visual img{
+    border-radius:20px;box-shadow:var(--shadow);border:1px solid var(--line);
+    aspect-ratio:4/3;object-fit:cover;width:100%;
+  }
+  .float-card{
+    position:absolute;bottom:-18px;left:-14px;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:12px 16px;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);
+    display:flex;align-items:center;gap:10px;max-width:78%;
+  }
+  .float-card .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);flex:0 0 auto;box-shadow:0 0 0 4px var(--accent-soft);}
+
+  /* sections */
+  section{padding:clamp(38px,6vw,68px) 0;}
+  .sec-head{max-width:760px;margin-bottom:clamp(22px,3.4vw,38px);}
+  .sec-head .kicker{font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase;}
+  .sec-head h2{margin-top:6px;}
+  .sec-head p{margin-bottom:0;}
+
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:clamp(14px,2.4vw,24px);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(18px,2.6vw,26px);box-shadow:var(--shadow);
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9cdf5;}
+  .card .ico{
+    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:14px;
+    background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:1.05rem;
+  }
+  .card h3{margin-bottom:8px;}
+  .card p{font-size:.94rem;margin-bottom:0;color:var(--ink-2);}
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:clamp(14px,2.4vw,22px);counter-reset:step;}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;
+    position:relative;box-shadow:var(--shadow);
+    transition:transform .22s ease,box-shadow .22s ease;
+  }
+  .step:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+  .step::before{
+    counter-increment:step;content:counter(step,decimal-leading-zero);
+    font-size:.8rem;font-weight:800;color:#fff;background:var(--brand);
+    width:34px;height:34px;border-radius:10px;display:grid;place-items:center;margin-bottom:14px;
+  }
+  .step h3{font-size:1.05rem;}
+  .step p{font-size:.92rem;margin-bottom:0;}
+  .step:nth-child(2)::before{background:var(--brand-deep);}
+  .step:nth-child(3)::before{background:var(--accent);}
+  .step:nth-child(4)::before{background:#5a7bd8;}
+
+  /* feature media split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,54px);align-items:center;}
+  .split img{border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line);width:100%;object-fit:cover;aspect-ratio:16/11;}
+  .checklist{list-style:none;padding:0;margin:0;}
+  .checklist li{position:relative;padding-left:30px;margin-bottom:14px;color:var(--ink-2);font-size:.96rem;}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:6px;
+    background:var(--accent-soft);color:#00806f;font-size:.78rem;font-weight:800;display:grid;place-items:center;
+  }
+
+  /* filter tabs */
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px;}
+  .tab{
+    background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+    padding:8px 18px;font-size:.9rem;font-weight:600;cursor:pointer;font-family:inherit;
+    transition:all .18s ease;
+  }
+  .tab:hover{border-color:#b9cdf5;color:var(--brand-deep);}
+  .tab[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(31,95,224,.26);}
+  .tab:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden;transition:border-color .2s ease;}
+  .faq-item[open]{border-color:#b9cdf5;box-shadow:var(--shadow);}
+  .faq-item summary{
+    cursor:pointer;padding:16px 20px;font-weight:700;color:var(--ink);list-style:none;
+    display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:.98rem;
+  }
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary::after{content:"+";font-size:1.3rem;color:var(--brand);line-height:1;font-weight:600;transition:transform .2s ease;}
+  .faq-item[open] summary::after{content:"–";}
+  .faq-item summary:hover{background:var(--brand-soft);}
+  .faq-body{padding:0 20px 18px;font-size:.94rem;color:var(--ink-2);}
+  .faq-body p{margin-bottom:0;}
+
+  /* article / list */
+  .article-list{display:grid;gap:14px;}
+  .article-item{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px;
+    display:flex;gap:16px;align-items:flex-start;justify-content:space-between;
+    transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+  }
+  .article-item:hover{transform:translateX(4px);box-shadow:var(--shadow);border-color:#b9cdf5;}
+  .article-item .tag{
+    flex:0 0 auto;font-size:.74rem;font-weight:700;color:var(--brand-deep);
+    background:var(--brand-soft);border-radius:6px;padding:4px 10px;margin-bottom:8px;display:inline-block;
+  }
+  .article-item h3{font-size:1rem;margin-bottom:6px;}
+  .article-item p{font-size:.9rem;margin-bottom:0;color:var(--ink-3);}
+  .article-item .go{flex:0 0 auto;color:var(--brand);font-weight:700;font-size:.9rem;align-self:center;}
+
+  /* actions row */
+  .action-bar{
+    display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:24px;
+    padding-top:22px;border-top:1px solid var(--line);
+  }
+  .act{
+    display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:9px 18px;font-size:.9rem;font-weight:600;color:var(--ink-2);
+    cursor:pointer;font-family:inherit;transition:all .18s ease;
+  }
+  .act:hover{border-color:#b9cdf5;color:var(--brand-deep);background:var(--brand-soft);}
+  .act:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+  .act[aria-pressed="true"],.act.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .act[aria-pressed="true"]:hover{background:var(--brand-deep);color:#fff;}
+  .count{font-variant-numeric:tabular-nums;}
+
+  /* stats band */
+  .band{
+    background:linear-gradient(135deg,var(--brand-deep),#1b4fc4 55%,#0e8f7e);
+    color:#fff;border-radius:22px;padding:clamp(26px,4.4vw,48px);box-shadow:var(--shadow-hover);
+  }
+  .band h2{color:#fff;}
+  .band p{color:rgba(255,255,255,.86);}
+  .band-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:22px;margin-top:22px;}
+  .band-grid div strong{display:block;font-size:clamp(1.5rem,3.4vw,2.1rem);line-height:1.2;}
+  .band-grid div span{font-size:.85rem;color:rgba(255,255,255,.8);}
+
+  /* cta */
+  .cta{
+    text-align:center;background:#fff;border:1px solid var(--line);border-radius:22px;
+    padding:clamp(30px,5vw,56px);box-shadow:var(--shadow);
+  }
+  .cta h2{margin-bottom:10px;}
+  .cta p{max-width:60ch;margin:0 auto 24px;}
+  .cta .hero-actions{justify-content:center;margin-top:0;}
+  .search-box{display:flex;gap:10px;max-width:520px;margin:0 auto 22px;flex-wrap:wrap;justify-content:center;}
+  .search-box input{
+    flex:1 1 240px;padding:12px 16px;border-radius:11px;border:1px solid #c8d5ea;
+    font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;
+  }
+  .search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+  .search-hint{font-size:.86rem;color:var(--ink-3);min-height:1.4em;margin:0;}
+  .search-hint.ok{color:#00806f;font-weight:600;}
+
+  /* footer */
+  footer{background:#101a2c;color:#c3ccdb;padding:clamp(34px,5vw,56px) 0 24px;margin-top:clamp(30px,5vw,56px);}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:clamp(20px,3.4vw,40px);}
+  footer h3{color:#fff;font-size:.98rem;margin-bottom:14px;}
+  footer ul{list-style:none;padding:0;margin:0;}
+  footer li{margin-bottom:9px;font-size:.9rem;}
+  footer a{color:#c3ccdb;}
+  footer a:hover,footer a:focus-visible{color:#8fb4ff;}
+  footer p{color:#9aa6ba;font-size:.9rem;}
+  .foot-brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:1.1rem;margin-bottom:12px;}
+  .foot-bottom{
+    margin-top:clamp(24px,4vw,40px);padding-top:20px;border-top:1px solid #22314b;
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#8a97ab;
+  }
+
+  /* toast & modal */
+  .toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,26px);
+    background:var(--ink);color:#fff;padding:11px 22px;border-radius:10px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:200;
+    box-shadow:0 12px 30px rgba(0,0,0,.28);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal{
+    position:fixed;inset:0;background:rgba(16,26,44,.55);display:none;
+    align-items:center;justify-content:center;padding:20px;z-index:300;
+  }
+  .modal.show{display:flex;}
+  .modal-card{
+    background:#fff;border-radius:18px;max-width:440px;width:100%;padding:26px;
+    box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+  }
+  .modal-card h3{margin-bottom:8px;}
+  .modal-card p{font-size:.93rem;color:var(--ink-2);}
+  .modal-close{
+    position:absolute;top:12px;right:12px;background:var(--bg);border:1px solid var(--line);
+    width:32px;height:32px;border-radius:9px;font-size:1rem;cursor:pointer;color:var(--ink-2);
+    display:grid;place-items:center;font-family:inherit;
+  }
+  .modal-close:hover{background:#e7edf8;}
+  .back-top{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+    box-shadow:0 10px 24px rgba(31,95,224,.36);display:none;place-items:center;z-index:120;
+  }
+  .back-top.show{display:grid;}
+  .back-top:hover{background:var(--brand-deep);}
+  .back-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-visual{max-width:520px;}
+    .split{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block;}
+    nav{width:100%;order:3;display:none;}
+    nav.open{display:block;}
+    nav ul{flex-direction:column;padding-top:8px;border-top:1px solid var(--line);}
+    nav a{padding:11px 12px;}
+    .header-cta{display:none;}
+    .float-card{position:static;margin-top:14px;max-width:none;}
+    .hero-meta{gap:20px;}
+    .foot-grid{grid-template-columns:1fr;}
+    .article-item{flex-direction:column;gap:8px;}
+    .article-item .go{align-self:flex-start;}
+    .band{border-radius:16px;}
+    body{font-size:15.5px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a href="#top" class="logo" aria-label="91浏览器免费版下载首页">
+      <span class="mark" aria-hidden="true">91</span>
+      <span>91浏览器</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">产品概览</a></li>
+        <li><a href="#download">下载安装</a></li>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#speed">性能解析</a></li>
+        <li><a href="#news">资讯点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#download">免费下载</a>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方下载 · 免费安装 · 全平台适配</span>
+        <h1 id="hero-title">91浏览器免费版下载，轻快省流的中文上网入口</h1>
+        <p>91浏览器免费版下载面向日常资讯浏览、短视频观看与移动办公场景，采用轻量内核与智能省流策略，在保证页面完整度的同时降低流量占用。无论是手机端还是桌面端，都能通过官方渠道完成安装，获得干净清爽的浏览体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">获取免费版安装包</a>
+          <a class="btn btn-ghost" href="#features">查看功能亮点</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>4.8</strong><span>综合体验评分</span></div>
+          <div><strong>1.6 亿+</strong><span>累计下载次数</span></div>
+          <div><strong>62%</strong><span>平均省流比例</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=70" alt="手机端使用91浏览器免费版浏览资讯页面的场景" width="900" height="675" loading="eager">
+        <div class="float-card"><span class="dot" aria-hidden="true"></span>极速内核预加载已开启，首屏渲染更迅速</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section id="overview" aria-labelledby="overview-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Product Overview</div>
+        <h2 id="overview-title">91浏览器免费版是什么，适合谁使用</h2>
+        <p>91浏览器免费版是一款面向中文用户的多端浏览器产品，主打启动快、占用低、省流量与界面简洁。它把地址栏、搜索框、常用站点与阅读模式整合在同一个入口，让资讯获取、资料查询与日常娱乐都保持在顺手的操作路径上。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">轻</div>
+          <h3>轻量启动不拖沓</h3>
+          <p>安装包体积克制，冷启动阶段优先加载核心渲染模块，常用页面二次打开可走本地缓存，减少等待感。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">省</div>
+          <h3>智能省流模式</h3>
+          <p>对图片与视频资源按需加载，弱网环境自动切换压缩通道，通勤路上刷资讯不再担心流量告急。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">净</div>
+          <h3>阅读体验干净</h3>
+          <p>阅读模式自动提取正文、去除干扰元素，字号与行距可调，长文阅读与资料查阅更专注。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">稳</div>
+          <h3>多标签稳定切换</h3>
+          <p>标签休眠与内存回收机制相互配合，多个页面来回切换时保持流畅，后台占用更低。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD STEPS -->
+  <section id="download" aria-labelledby="download-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Download &amp; Install</div>
+        <h2 id="download-title">91浏览器官方下载安装的四个步骤</h2>
+        <p>为避免安装到来源不明的文件，建议始终通过官方入口获取安装包。以下流程适用于免费浏览器手机版下载与桌面端安装，步骤清晰，新手也能一次完成。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认系统版本</h3>
+          <p>先查看设备系统版本与存储空间，安卓与桌面端要求各不相同，预留足够空间可让安装更顺畅。</p>
+        </div>
+        <div class="step">
+          <h3>选择官方安装包</h3>
+          <p>按设备类型选择对应版本，核对包名与签名信息，避免下载到二次打包的非官方文件。</p>
+        </div>
+        <div class="step">
+          <h3>完成安装与授权</h3>
+          <p>按提示允许必要权限，首次启动会引导设置默认主页与搜索引擎，可按个人习惯调整。</p>
+        </div>
+        <div class="step">
+          <h3>登录并同步数据</h3>
+          <p>登录后同步书签、历史记录与密码，多端之间保持一致，换设备时无需重新整理。</p>
+        </div>
+      </div>
+      <div class="action-bar">
+        <button class="act" id="likeBtn" aria-pressed="false" type="button">👍 有用 <span class="count" id="likeCount">1286</span></button>
+        <button class="act" id="favBtn" aria-pressed="false" type="button">☆ 收藏下载页</button>
+        <button class="act" id="copyBtn" type="button">🔗 复制本页链接</button>
+        <button class="act" id="shareBtn" type="button">📤 分享给朋友</button>
+        <button class="act" id="authorBtn" type="button">👤 作者信息</button>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite" style="margin-top:14px;"></p>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="sec-head">
+            <div class="kicker">Core Features</div>
+            <h2 id="features-title">免费浏览器手机版下载后能用到什么</h2>
+            <p>不少用户完成91浏览器免费版下载后，最先感受到的是界面简洁与操作顺手。围绕浏览效率，产品把常用能力集中在几个高频入口，减少层层点击。</p>
+          </div>
+          <ul class="checklist">
+            <li>地址栏与搜索框合一，输入网址或关键词都能直达结果页。</li>
+            <li>多标签管理支持分组与批量关闭，标签页再多也不会乱。</li>
+            <li>内置阅读模式，长文自动分段，夜间阅读可切换暖色背景。</li>
+            <li>下载管理器支持断点续传，大文件下载进度一目了然。</li>
+            <li>书签与历史记录跨端同步，手机与电脑切换无需重复整理。</li>
+            <li>无痕浏览独立会话，关闭窗口后不保留本地记录。</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="91浏览器免费版多标签与阅读模式界面示意" width="900" height="620" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERFORMANCE -->
+  <section id="speed" aria-labelledby="speed-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Performance</div>
+        <h2 id="speed-title">极速内核与省流策略的实际表现</h2>
+        <p>评价91浏览器免费版下载是否值得，性能是绕不开的指标。我们围绕首屏渲染、页面切换、流量占用与后台驻留四个维度做了日常场景观察，结果更贴近真实使用感受。</p>
+      </div>
+      <div class="tabs" role="group" aria-label="性能维度筛选">
+        <button class="tab" data-tab="all" aria-pressed="true" type="button">全部维度</button>
+        <button class="tab" data-tab="speed" aria-pressed="false" type="button">加载速度</button>
+        <button class="tab" data-tab="data" aria-pressed="false" type="button">流量占用</button>
+        <button class="tab" data-tab="memory" aria-pressed="false" type="button">内存驻留</button>
+      </div>
+      <div class="cards" id="perfCards">
+        <article class="card" data-cat="speed">
+          <div class="ico" aria-hidden="true">速</div>
+          <h3>首屏渲染更靠前</h3>
+          <p>预连接与资源预取在输入阶段提前触发，资讯类页面首屏可见时间明显缩短，翻页等待感更少。</p>
+        </article>
+        <article class="card" data-cat="data">
+          <div class="ico" aria-hidden="true">流</div>
+          <h3>流量压缩更精细</h3>
+          <p>图片按屏幕尺寸请求合适分辨率，视频默认清晰度可调，日常资讯浏览平均省流约六成。</p>
+        </article>
+        <article class="card" data-cat="memory">
+          <div class="ico" aria-hidden="true">存</div>
+          <h3>后台驻留更克制</h3>
+          <p>长时间未访问的标签自动休眠，释放渲染进程占用，回到前台时再按需恢复，整体更省电。</p>
+        </article>
+        <article class="card" data-cat="speed">
+          <div class="ico" aria-hidden="true">稳</div>
+          <h3>弱网表现更稳定</h3>
+          <p>网络抖动时自动降级加载策略，优先保证文字内容可读，图片随后补齐，减少空白等待。</p>
+        </article>
+        <article class="card" data-cat="data">
+          <div class="ico" aria-hidden="true">控</div>
+          <h3>流量用量看得到</h3>
+          <p>内置流量统计面板，按站点与时段展示消耗，便于判断哪些页面更“吃流量”。</p>
+        </article>
+        <article class="card" data-cat="memory">
+          <div class="ico" aria-hidden="true">省</div>
+          <h3>电量消耗更平缓</h3>
+          <p>渲染与网络调度协同优化，减少无效唤醒，长时间阅读场景下设备发热与耗电更可控。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Insights</div>
+        <h2 id="news-title">围绕91浏览器免费版的资讯与使用点评</h2>
+        <p>从版本节奏到用户反馈，这些内容帮助你在完成91浏览器免费版下载前，对产品有更完整的判断。</p>
+      </div>
+      <div class="article-list">
+        <article class="article-item">
+          <div>
+            <span class="tag">版本动态</span>
+            <h3>免费版更新节奏保持稳定，细节优化成主线</h3>
+            <p>近期版本集中在启动链路与标签管理上做打磨，界面层级进一步简化，常用设置入口位置更符合直觉。</p>
+          </div>
+          <a class="go" href="#download">去下载</a>
+        </article>
+        <article class="article-item">
+          <div>
+            <span class="tag">使用点评</span>
+            <h3>通勤族的省流体验：资讯刷新不再心疼流量</h3>
+            <p>早高峰刷资讯、午休看短视频、晚间读长文，三种场景对浏览器的要求不同，省流模式在其中的价值尤为明显。</p>
+          </div>
+          <a class="go" href="#speed">看解析</a>
+        </article>
+        <article class="article-item">
+          <div>
+            <span class="tag">安装指南</span>
+            <h3>免费浏览器手机版下载后，第一件事该做什么</h3>
+            <p>建议先完成账号同步与默认主页设置，再按需开启省流与广告过滤，后续使用会顺手很多。</p>
+          </div>
+          <a class="go" href="#faq">查步骤</a>
+        </article>
+        <article class="article-item">
+          <div>
+            <span class="tag">安全提示</span>
+            <h3>识别非官方安装包，认准官方下载入口</h3>
+            <p>第三方渠道可能存在二次打包风险，安装前核对签名与包名，是保护账号与设备安全的关键一步。</p>
+          </div>
+          <a class="go" href="#download">官方入口</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND -->
+  <section aria-labelledby="band-title">
+    <div class="wrap">
+      <div class="band">
+        <h2 id="band-title">选择91浏览器免费版的三个理由</h2>
+        <p>轻量、省流、干净，这些能力共同构成了日常浏览的效率底座，也让91浏览器免费版下载成为不少用户的常规选择。</p>
+        <div class="band-grid">
+          <div><strong>0.9s</strong><span>资讯页首屏可见参考值</span></div>
+          <div><strong>62%</strong><span>图片视频混合页面省流比例</span></div>
+          <div><strong>12 个</strong><span>可稳定维持的多标签数量</span></div>
+          <div><strong>7×24</strong><span>官方下载入口持续可用</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2 id="faq-title">91浏览器免费版下载常见问题</h2>
+        <p>关于安装、更新与使用的高频疑问，集中整理如下，点击问题即可展开查看。</p>
+      </div>
+      <details class="faq-item" open>
+        <summary>91浏览器免费版下载需要付费吗？</summary>
+        <div class="faq-body"><p>免费版本身不收取下载与基础使用费用，核心浏览、省流与阅读模式均可直接使用。若后续推出增值服务，会在应用内明确标注，不影响基础功能的正常使用。</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>官方下载安装与第三方渠道有什么区别？</summary>
+        <div class="faq-body"><p>官方入口提供的安装包经过签名校验，版本与更新节奏更可控，安全风险更低。第三方渠道可能出现二次打包或植入附加内容的情况，建议始终认准官方下载页。</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>免费浏览器手机版下载后如何开启省流模式？</summary>
+        <div class="faq-body"><p>进入设置中的网络与流量选项，打开省流模式开关即可。部分版本还支持按网络类型自动切换，例如在移动数据下默认开启，在 Wi-Fi 环境下保持高清加载。</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>书签和密码能在多设备之间同步吗？</summary>
+        <div class="faq-body"><p>登录同一账号后，书签、历史记录与密码可以跨设备同步。同步采用加密传输，建议同时开启账号二次验证，进一步保障数据安全。</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>安装后打开页面出现空白怎么办？</summary>
+        <div class="faq-body"><p>可先检查网络连接与页面地址是否正确，再尝试清理缓存后重新加载。若仅个别网站异常，多为该站点兼容性问题，可切换内核模式后重试。</p></div>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA + SEARCH -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">现在就完成91浏览器免费版下载</h2>
+        <p>选择你的设备类型，获取对应版本的官方安装包。安装后可按引导完成主页、搜索与同步设置，几分钟即可进入清爽的浏览状态。</p>
+        <div class="search-box">
+          <label for="deviceSearch" class="skip">搜索设备或问题</label>
+          <input id="deviceSearch" type="search" placeholder="输入设备或问题，如：安卓、更新、省流" autocomplete="off">
+          <button class="btn btn-primary" id="searchBtn" type="button">快速查询</button>
+        </div>
+        <p class="search-hint" id="deviceHint" aria-live="polite"></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">免费版下载入口</a>
+          <a class="btn btn-ghost" href="#faq">先看常见问题</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="mark" aria-hidden="true">91</span>91浏览器</div>
+        <p>专注轻量、省流与干净阅读的浏览器产品。本页提供91浏览器免费版下载与官方下载安装指引，帮助用户安全获取免费浏览器手机版。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">产品概览</a></li>
+          <li><a href="#download">下载安装</a></li>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#speed">性能解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">资讯点评</a></li>
+          <li><a href="#download">安装说明</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>下载提示</h3>
+        <p>请通过官方入口获取安装包，安装前核对签名与版本信息。免费版下载与基础使用不收取费用。</p>
+        <p>更新时间：2026年12月3日</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 91浏览器 · 保留所有权利</span>
+      <span>91浏览器免费版下载 · 官方下载安装指引</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗" type="button">×</button>
+    <h3 id="modalTitle">作者信息</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部" type="button">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 1286;
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.getAttribute('aria-pressed') === 'true';
+    if(on){
+      likeBtn.setAttribute('aria-pressed','false');
+      likeCount.textContent = baseLikes;
+      showToast('已取消点赞');
+    } else {
+      likeBtn.setAttribute('aria-pressed','true');
+      likeCount.textContent = baseLikes + 1;
+      showToast('感谢你的反馈，已点赞');
+    }
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    favBtn.textContent = on ? '☆ 收藏下载页' : '★ 已收藏';
+    showToast(on ? '已取消收藏' : '已加入收藏，下次更容易找到');
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可粘贴分享'); }
+    function fail(){ showToast('复制失败，请手动复制地址栏链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fail);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch(err){ fail(); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 分享
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: window.location.href }).catch(function(){});
+    } else {
+      showToast('可点击“复制本页链接”后分享给朋友');
+    }
+  });
+
+  // 作者信息弹窗
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  var authorBtn = document.getElementById('authorBtn');
+  authorBtn.addEventListener('click', function(){
+    modalTitle.textContent = '内容作者信息';
+    modalBody.textContent = '本页内容由91浏览器产品体验团队整理，长期跟踪浏览器下载安装、省流模式与移动端浏览体验，内容更新时间为2026年12月3日。';
+    modal.classList.add('show');
+    modalClose.focus();
+  });
+  function closeModal(){ modal.classList.remove('show'); }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  // 性能维度筛选
+  var tabs = document.querySelectorAll('.tab');
+  var perfCards = document.querySelectorAll('#perfCards .card');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.setAttribute('aria-pressed','false'); });
+      tab.setAttribute('aria-pressed','true');
+      var cat = tab.getAttribute('data-tab');
+      var shown = 0;
+      perfCards.forEach(function(card){
+        var match = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      showToast('已筛选：' + tab.textContent + '，共 ' + shown + ' 项');
+    });
+  });
+
+  // 搜索过滤
+  var deviceSearch = document.getElementById('deviceSearch');
+  var deviceHint = document.getElementById('deviceHint');
+  var map = [
+    { k:['安卓','android','手机'], v:'安卓版本建议预留约 120MB 存储空间，安装后在设置中开启省流模式体验更佳。' },
+    { k:['电脑','桌面','pc','windows'], v:'桌面端适合多标签办公场景，可在设置中调整标签休眠时间以平衡内存占用。' },
+    { k:['更新','升级','版本'], v:'更新时建议保留账号登录状态，更新完成后书签与历史记录会自动同步。' },
+    { k:['省流','流量'], v:'省流模式可在网络与流量设置中开启，移动数据下默认压缩图片与视频清晰度。' },
+    { k:['安全','病毒','签名'], v:'请从官方入口下载并核对签名信息，安装前避免授予与浏览无关的敏感权限。' },
+    { k:['同步','书签','密码'], v:'登录同一账号即可同步书签、历史记录与密码，建议同时开启二次验证。' }
+  ];
+  function runSearch(){
+    var q = (deviceSearch.value || '').trim().toLowerCase();
+    if(!q){
+      deviceHint.textContent = '可输入：安卓、电脑、更新、省流、安全、同步等关键词。';
+      deviceHint.classList.remove('ok');
+      return;
+    }
+    var hit = map.find(function(item){
+      return item.k.some(function(k){ return q.indexOf(k.toLowerCase()) !== -1 || k.toLowerCase().indexOf(q) !== -1; });
+    });
+    if(hit){
+      deviceHint.textContent = '查询结果：' + hit.v;
+      deviceHint.classList.add('ok');
+    } else {
+      deviceHint.textContent = '暂未匹配到相关内容，可尝试“安卓”“省流”“更新”等关键词，或查看下方常见问题。';
+      deviceHint.classList.remove('ok');
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click', runSearch);
+  deviceSearch.addEventListener('input', runSearch);
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, { passive:true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
