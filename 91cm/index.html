@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91cm官网_91cm潮流影像社区_高清视觉作品在线欣赏</title>
+<meta name="description" content="91cm官网是专注高品质视觉影像的潮流社区，提供原创摄影作品、影像资讯与创作者交流空间，探索城市光影美学。">
+<meta name="keywords" content="91cm官网,91cm,潮流影像,视觉作品,光影社区">
+<meta name="theme-color" content="#14213d">
+<link rel="canonical" href="https://www.91cm.example/">
+<meta property="og:title" content="91cm官网_91cm潮流影像社区_高清视觉作品在线欣赏">
+<meta property="og:description" content="91cm官网专注高品质视觉影像，汇聚原创摄影作品与创作者交流空间。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "91cm",
+  "alternateName": "91cm官网",
+  "url": "https://www.91cm.example/",
+  "description": "91cm官网是专注高品质视觉影像的潮流社区，提供原创摄影作品、影像资讯与创作者交流空间。",
+  "logo": "https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=200&q=70",
+  "sameAs": ["https://www.91cm.example/about"],
+  "email": "contact@91cm.example"
+}
+</script>
+<style>
+  :root{
+    --brand:#14213d;
+    --brand-2:#2b4c7e;
+    --accent:#f2a541;
+    --accent-2:#e07a5f;
+    --ink:#1b2430;
+    --ink-soft:#4a5568;
+    --line:#d9e0ea;
+    --bg:#f5f7fb;
+    --card:#ffffff;
+    --ok:#1f8a70;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(20,33,61,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-2);text-decoration:none}
+  a:hover{color:var(--accent-2)}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+  ::selection{background:var(--accent);color:#fff}
+  .wrap{width:min(1200px,92vw);margin-inline:auto}
+  /* 顶部进度条 */
+  #progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent-2));z-index:99;transition:width .1s linear}
+
+  /* 头部 */
+  header.site{
+    position:sticky;top:0;z-index:80;
+    background:rgba(20,33,61,.94);
+    backdrop-filter:blur(10px);
+    color:#fff;
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{
+    font-size:1.45rem;font-weight:800;letter-spacing:.06em;color:#fff;
+    display:flex;align-items:baseline;gap:.35rem;
+  }
+  .logo span{font-size:.62rem;font-weight:500;letter-spacing:.28em;color:var(--accent);text-transform:uppercase}
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;flex-wrap:wrap}
+  nav.main a{
+    display:block;padding:.5rem .85rem;color:#dbe4f0;font-size:.95rem;border-radius:8px;
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:rgba(255,255,255,.13);color:#fff}
+  nav.main a.active{color:var(--accent)}
+  .burger{
+    display:none;margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.4);
+    color:#fff;font-size:1.1rem;padding:.35rem .7rem;border-radius:9px;cursor:pointer;
+  }
+  .search{margin-left:.6rem;display:flex;align-items:center;gap:.4rem}
+  .search input{
+    width:180px;padding:.45rem .7rem;border-radius:9px;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.1);color:#fff;font-size:.9rem;transition:width .25s,border-color .2s;
+  }
+  .search input::placeholder{color:#b8c4d8}
+  .search input:focus{width:230px;border-color:var(--accent);background:rgba(255,255,255,.16)}
+  .search button{
+    border:none;background:var(--accent);color:#20180a;font-weight:700;padding:.45rem .8rem;
+    border-radius:9px;cursor:pointer;font-size:.88rem;transition:filter .2s;
+  }
+  .search button:hover{filter:brightness(1.08)}
+
+  /* 主视觉 */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(115deg,#14213d 0%,#20325a 45%,#2b4c7e 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:url("https://images.unsplash.com/photo-1519669556878-63bdad8a1a49?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+    opacity:.26;mix-blend-mode:luminosity;
+  }
+  .hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:4.6rem 0 4.2rem}
+  .hero h1{font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero p.lead{font-size:1.03rem;color:#d6e0ef;max-width:34em;margin:0 0 1.8rem}
+  .kpis{display:flex;gap:1.8rem;flex-wrap:wrap;margin-bottom:1.9rem}
+  .kpis div{min-width:92px}
+  .kpis b{display:block;font-size:1.55rem;color:var(--accent);line-height:1.2}
+  .kpis small{color:#bbc9dc;font-size:.8rem;letter-spacing:.05em}
+  .btn-row{display:flex;gap:.8rem;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:999px;
+    font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+    transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+  }
+  .btn.primary{background:var(--accent);color:#20180a}
+  .btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(242,165,65,.35)}
+  .btn.ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.42);color:#fff}
+  .btn.ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+  .hero-visual{
+    display:grid;grid-template-columns:1fr 1fr;gap:.9rem;
+  }
+  .hero-visual figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.32);position:relative}
+  .hero-visual figure:nth-child(1){grid-row:span 2;aspect-ratio:3/4}
+  .hero-visual figure:nth-child(2),.hero-visual figure:nth-child(3){aspect-ratio:4/3}
+  .hero-visual img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .hero-visual figure:hover img{transform:scale(1.07)}
+  .hero-visual figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:.7rem .8rem;font-size:.78rem;
+    background:linear-gradient(transparent,rgba(10,18,32,.85));color:#e8eef7;
+  }
+
+  /* 通用 section */
+  section{padding:3.6rem 0}
+  section.alt{background:#fff}
+  .sec-head{max-width:62em;margin-bottom:2rem}
+  .sec-tag{
+    display:inline-block;font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--accent-2);font-weight:700;margin-bottom:.5rem;
+  }
+  .sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.1rem 0 .7rem;color:var(--brand)}
+  .sec-head p{color:var(--ink-soft);margin:0;font-size:.98rem}
+
+  /* 作品网格 */
+  .tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem}
+  .tag{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+    padding:.35rem .95rem;font-size:.86rem;cursor:pointer;transition:all .2s;
+  }
+  .tag:hover{border-color:var(--brand-2);color:var(--brand-2)}
+  .tag.on{background:var(--brand);border-color:var(--brand);color:#fff}
+  .grid{
+    display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.4rem;
+  }
+  .card{
+    background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c2d1e6}
+  .card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:#e8eef7}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .card:hover .thumb img{transform:scale(1.08)}
+  .card .badge{
+    position:absolute;top:.7rem;left:.7rem;background:rgba(20,33,61,.82);color:#fff;
+    font-size:.72rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.04em;
+  }
+  .card .body{padding:1rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .card h3{font-size:1.02rem;margin:0;color:var(--brand);line-height:1.5}
+  .card p{margin:0;font-size:.88rem;color:var(--ink-soft);flex:1}
+  .card .meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:#7b8798;margin-top:.2rem}
+  .actions{display:flex;gap:.5rem;margin-top:.7rem;align-items:center}
+  .icon-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+    font-size:.82rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.32rem;
+    transition:all .2s;
+  }
+  .icon-btn:hover{border-color:var(--accent-2);color:var(--accent-2)}
+  .icon-btn.liked{background:#fdeeea;border-color:var(--accent-2);color:#c9532f;font-weight:700}
+  .icon-btn.saved{background:#eef6f4;border-color:var(--ok);color:var(--ok);font-weight:700}
+  .link-btn{margin-left:auto;font-size:.8rem;background:none;border:none;color:var(--brand-2);cursor:pointer;padding:.3rem}
+  .link-btn:hover{text-decoration:underline}
+  .empty{
+    grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.6rem 1rem;
+    border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+  }
+
+  /* 介绍双栏 */
+  .split{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+  .split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .split h2{font-size:clamp(1.4rem,2.4vw,1.9rem);color:var(--brand);margin-top:.2rem}
+  .split p{color:var(--ink-soft)}
+  .facts{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.65rem}
+  .facts li{display:flex;gap:.7rem;align-items:flex-start;font-size:.93rem;color:var(--ink)}
+  .facts li::before{
+    content:"✓";flex:none;width:1.35rem;height:1.35rem;border-radius:50%;background:var(--brand);
+    color:#fff;font-size:.75rem;display:grid;place-items:center;margin-top:.22rem;
+  }
+
+  /* 数据条 */
+  .stats{background:var(--brand);color:#fff;padding:2.6rem 0}
+  .stats .grid{grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.6rem;text-align:center}
+  .stats b{display:block;font-size:clamp(1.6rem,3vw,2.3rem);color:var(--accent);line-height:1.2}
+  .stats span{font-size:.86rem;color:#c2cfe0;letter-spacing:.04em}
+
+  /* 资讯列表 */
+  .news{display:grid;gap:1.3rem}
+  .news-item{
+    display:grid;grid-template-columns:210px 1fr;gap:1.3rem;background:#fff;border:1px solid var(--line);
+    border-radius:var(--radius);padding:.9rem;transition:box-shadow .25s,transform .25s;
+  }
+  .news-item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+  .news-item img{border-radius:10px;width:100%;height:100%;object-fit:cover;aspect-ratio:16/10}
+  .news-item time{font-size:.78rem;color:var(--accent-2);font-weight:700;letter-spacing:.05em}
+  .news-item h3{margin:.3rem 0 .45rem;font-size:1.06rem;color:var(--brand);line-height:1.5}
+  .news-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+  .more-wrap{text-align:center;margin-top:1.8rem}
+  .more-wrap button{
+    border:1px solid var(--brand);background:#fff;color:var(--brand);padding:.6rem 1.6rem;
+    border-radius:999px;font-weight:700;cursor:pointer;font-size:.92rem;transition:all .2s;
+  }
+  .more-wrap button:hover{background:var(--brand);color:#fff}
+
+  /* 创作者 */
+  .people{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.3rem}
+  .person{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem;text-align:center;
+    transition:transform .25s,box-shadow .25s;
+  }
+  .person:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .person img{width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;border:3px solid #e7eef8}
+  .person h3{margin:0 0 .2rem;font-size:1rem;color:var(--brand)}
+  .person .role{font-size:.78rem;color:var(--accent-2);letter-spacing:.06em;font-weight:700}
+  .person p{font-size:.86rem;color:var(--ink-soft);margin:.6rem 0 1rem}
+
+  /* FAQ */
+  .faq{max-width:860px;margin-inline:auto;display:grid;gap:.8rem}
+  .qa{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .qa button{
+    width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;font-size:.98rem;
+    font-weight:700;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .qa button span{transition:transform .25s;color:var(--accent-2);font-size:1.1rem}
+  .qa.open button span{transform:rotate(45deg)}
+  .qa .ans{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem}
+  .qa .ans p{margin:0 0 1rem;font-size:.9rem;color:var(--ink-soft)}
+
+  /* 订阅/投稿 */
+  .cta{
+    background:linear-gradient(120deg,#1d2d50,#2b4c7e);color:#fff;border-radius:20px;
+    padding:2.6rem 2rem;text-align:center;box-shadow:var(--shadow);
+  }
+  .cta h2{font-size:clamp(1.35rem,2.5vw,1.9rem);margin:0 0 .7rem}
+  .cta p{color:#cfdaea;max-width:46em;margin:0 auto 1.6rem;font-size:.96rem}
+  .form-inline{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+  .form-inline input{
+    min-width:240px;padding:.72rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+    background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;
+  }
+  .form-inline input::placeholder{color:#bccbe0}
+
+  /* 页脚 */
+  footer.site{background:#101a2e;color:#9fb0c8;padding:2.8rem 0 1.6rem;font-size:.87rem}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+  footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+  footer a{color:#9fb0c8}
+  footer a:hover{color:var(--accent)}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;
+  }
+
+  /* 回到顶部 */
+  #top{
+    position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:none;
+    background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+    transition:opacity .25s,transform .25s;box-shadow:0 8px 20px rgba(20,33,61,.3);z-index:70;
+  }
+  #top.show{opacity:1;pointer-events:auto}
+  #top:hover{transform:translateY(-4px);background:var(--brand-2)}
+
+  /* Toast & Modal */
+  #toast{
+    position:fixed;left:50%;bottom:38px;transform:translate(-50%,20px);background:#16233d;color:#fff;
+    padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;
+    transition:all .3s;z-index:120;box-shadow:0 10px 26px rgba(0,0,0,.3);
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(12,20,34,.62);display:none;place-items:center;z-index:130;padding:1rem;
+  }
+  .modal-mask.show{display:grid}
+  .modal{
+    background:#fff;border-radius:18px;padding:1.8rem;width:min(520px,94vw);
+    box-shadow:0 24px 60px rgba(0,0,0,.35);animation:pop .25s ease;
+  }
+  @keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+  .modal h3{margin:0 0 .6rem;color:var(--brand);font-size:1.15rem}
+  .modal p{font-size:.9rem;color:var(--ink-soft)}
+  .modal .close{
+    float:right;border:none;background:#eef2f8;color:var(--brand);width:32px;height:32px;border-radius:50%;
+    cursor:pointer;font-size:1rem;line-height:1;
+  }
+  .modal textarea{width:100%;min-height:100px;border:1px solid var(--line);border-radius:10px;padding:.7rem;font:inherit;font-size:.9rem;resize:vertical}
+  .modal .btn{margin-top:1rem}
+
+  /* 高亮搜索词 */
+  mark{background:rgba(242,165,65,.55);color:inherit;border-radius:3px;padding:0 2px}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero .wrap{grid-template-columns:1fr;padding:3.4rem 0}
+    .hero-visual{max-width:560px}
+    .split{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    nav.main{
+      position:absolute;top:100%;left:0;right:0;background:#14213d;padding:.6rem 1rem 1rem;
+      display:none;flex-direction:column;box-shadow:0 14px 26px rgba(0,0,0,.3);
+    }
+    nav.main.open{display:flex}
+    nav.main ul{flex-direction:column;gap:.2rem;width:100%}
+    nav.main a{padding:.65rem .8rem}
+    .burger{display:inline-block}
+    .search{order:3;width:100%;margin:.6rem 0 0}
+    .search input{width:100%}
+    .search input:focus{width:100%}
+    .bar{flex-wrap:wrap;padding:.6rem 0}
+    .news-item{grid-template-columns:1fr}
+    .news-item img{aspect-ratio:16/9}
+    .stats .grid{gap:1.2rem}
+    .kpis{gap:1.2rem}
+    section{padding:2.6rem 0}
+  }
+  @media (max-width:480px){
+    .hero-visual{grid-template-columns:1fr}
+    .hero-visual figure:nth-child(1){grid-row:auto;aspect-ratio:4/3}
+    .foot-grid{grid-template-columns:1fr}
+    .cta{padding:2rem 1.1rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="91cm 首页">91cm<span>official</span></a>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#works" class="active">影像作品</a></li>
+        <li><a href="#about">品牌解读</a></li>
+        <li><a href="#news">影像资讯</a></li>
+        <li><a href="#creators">创作者</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">投稿入口</a></li>
+      </ul>
+      <form class="search" role="search" id="searchForm">
+        <input type="search" id="q" placeholder="搜索作品 / 主题 / 标签" aria-label="站内搜索">
+        <button type="submit">搜索</button>
+      </form>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- 首屏 -->
+  <div class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <h1>91cm官网：用光影记录城市的<em>潮流影像</em></h1>
+        <p class="lead">91cm 是一个以视觉创作为核心的兴趣社区。我们把街头、建筑、人物与时装放进同样的取景框里，用真实的拍摄现场、可复用的创作方法，帮助每一位影像爱好者把灵感落成作品。</p>
+        <div class="kpis">
+          <div><b>12,600+</b><small>在线影像作品</small></div>
+          <div><b>860+</b><small>认证创作者</small></div>
+          <div><b>48</b><small>覆盖城市</small></div>
+          <div><b>9年</b><small>社区持续运营</small></div>
+        </div>
+        <div class="btn-row">
+          <a class="btn primary" href="#works">浏览本期精选 ↓</a>
+          <a class="btn ghost" href="#join">成为创作者</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=70" alt="摄影师手持相机在城市高处取景的影像创作场景" loading="lazy">
+          <figcaption>城市取景 · 91cm 影像企划</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="清晨薄雾笼罩的山林自然风光摄影作品" loading="lazy">
+          <figcaption>自然光线练习</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="城市街角建筑立面与行人构成的街拍影像" loading="lazy">
+          <figcaption>街头观察笔记</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <!-- 作品 -->
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Selected Works</span>
+        <h2>本期影像作品精选</h2>
+        <p>按题材浏览社区近期上传的原创作品。点击标签即可筛选，点击卡片右下角的「复制链接」可以把单件作品地址分享给同好。</p>
+      </div>
+      <div class="tags" id="tagBox" role="group" aria-label="作品标签筛选">
+        <button class="tag on" data-tag="all">全部</button>
+        <button class="tag" data-tag="城市">城市</button>
+        <button class="tag" data-tag="人像">人像</button>
+        <button class="tag" data-tag="建筑">建筑</button>
+        <button class="tag" data-tag="风光">风光</button>
+        <button class="tag" data-tag="纪实">纪实</button>
+      </div>
+      <div class="grid" id="workGrid"></div>
+    </div>
+  </section>
+
+  <!-- 品牌解读 -->
+  <section class="alt" id="about">
+    <div class="wrap split">
+      <div>
+        <span class="sec-tag">About 91cm</span>
+        <h2>91cm 想做的事：把「好看」变成「可学习」</h2>
+        <p>很多影像平台停留在展示层面，而 91cm 官网更关心作品背后的方法：这张照片在什么时间拍的、用了哪一支镜头、构图时放弃了什么、后期只动了哪几个参数。我们把每一次投稿都拆成「画面 + 说明 + 可复用经验」三部分，让浏览者不只是点赞，还能带走一套可执行的做法。</p>
+        <p>社区目前围绕城市观察、人像表达、建筑秩序与自然风光四条主线展开。每周固定更新两期精选，每月邀请三位创作者进行线上复盘，把他们在现场踩过的坑讲清楚，包括天气判断失误、机位选择偏差、以及如何在有限的通行条件下完成一组完成度更高的拍摄。</p>
+        <ul class="facts">
+          <li>作品说明强制填写拍摄时间、器材与后期思路，拒绝无信息量的上传</li>
+          <li>精选评审采用双人复核机制，避免单一审美偏好影响推荐结果</li>
+          <li>面向新手的「跟拍练习」栏目，提供统一拍摄清单与复盘模板</li>
+          <li>所有公开图片均标注作者授权范围，转载需保留署名与来源链接</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=900&q=70" alt="相机镜头与胶片卷并排摆放的摄影器材静物影像" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <div class="stats">
+    <div class="wrap grid">
+      <div><b>1.8 亿</b><span>累计作品浏览</span></div>
+      <div><b>24 期</b><span>年度主题企划</span></div>
+      <div><b>96%</b><span>创作者复投率</span></div>
+      <div><b>3.2 小时</b><span>平均审核时效</span></div>
+    </div>
+  </div>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Journal</span>
+        <h2>91cm 影像资讯与现场记录</h2>
+        <p>来自社区编辑部的观察笔记：展览、器材、拍摄现场与创作经验，每篇都标注了可落地的操作要点。</p>
+      </div>
+      <div class="news" id="newsList"></div>
+      <div class="more-wrap"><button id="moreNews" type="button">加载更多资讯</button></div>
+    </div>
+  </section>
+
+  <!-- 创作者 -->
+  <section class="alt" id="creators">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Creators</span>
+        <h2>与 91cm 同行的创作者</h2>
+        <p>他们来自不同城市、不同职业，却都在用影像记录自己真正关心的事物。点击头像下方的按钮可以查看创作档案。</p>
+      </div>
+      <div class="people" id="people"></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2>关于 91cm 官网的常见问题</h2>
+        <p>投稿流程、审核标准、版权归属与账号使用，这里一次性说明清楚。</p>
+      </div>
+      <div class="faq" id="faqBox"></div>
+    </div>
+  </section>
+
+  <!-- 投稿 CTA -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把你的下一组作品，交给 91cm</h2>
+        <p>无论是一次街角的随手记录，还是一整组打磨许久的专题，只要带有真实的时间、地点与思考，都值得被看见。留下邮箱，编辑部会在两个工作日内回复投稿指引。</p>
+        <form class="form-inline" id="joinForm">
+          <input type="email" id="joinEmail" placeholder="你的邮箱地址" aria-label="投稿联系邮箱" required>
+          <button class="btn primary" type="submit">提交投稿意向</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top" style="font-size:1.2rem">91cm<span>official</span></a>
+        <p>91cm官网是专注高品质视觉影像的潮流社区，提供原创摄影作品、影像资讯与创作者交流空间，探索城市光影美学。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#works">影像作品</a></li>
+          <li><a href="#about">品牌解读</a></li>
+          <li><a href="#news">影像资讯</a></li>
+          <li><a href="#creators">创作者</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>创作者服务</h4>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#faq">审核标准</a></li>
+          <li><a href="#faq">版权说明</a></li>
+          <li><a href="#faq">联系编辑部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注我们</h4>
+        <ul>
+          <li><a href="#top">微博 · 91cm影像</a></li>
+          <li><a href="#top">小红书 · 91cm</a></li>
+          <li><a href="#top">B站 · 91cm影像课</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 91cm官网 | 潮流影像社区 · 保留所有权利</span>
+      <span>内容均为社区创作者原创，转载需注明来源</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">标题</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 数据 ---------- */
+  var works = [
+    {id:'w1',title:'午后四点的旧巷',tag:'城市',img:'https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=600&q=70',alt:'午后阳光照进老城巷道的城市街景影像',desc:'低角度避开杂乱电线，用地面反光压缩空间，让巷口的暖色顺光把建筑纵向拉长。',author:'林见山',city:'苏州',likes:128},
+    {id:'w2',title:'逆光下的侧脸速写',tag:'人像',img:'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=70',alt:'逆光环境下人物侧脸轮廓的人像摄影作品',desc:'午后强逆光配合柔光板，保留发丝高光的同时，把眼窝的层次补回到可读范围。',author:'苏念',city:'成都',likes:96},
+    {id:'w3',title:'混凝土的秩序感',tag:'建筑',img:'https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=600&q=70',alt:'现代混凝土建筑立面线条构成的几何光影影像',desc:'对称构图配合阴天散射光，弱化明暗对比，把重点放在立面网格的重复节奏上。',author:'陈屿',city:'深圳',likes:74},
+    {id:'w4',title:'雾里的山脊线',tag:'风光',img:'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=70',alt:'云雾缭绕的高山山脊线风光摄影作品',desc:'等待云层开合的三分钟窗口，用中灰渐变镜压住过亮天空，保住山体的细节。',author:'何向阳',city:'昆明',likes:112},
+    {id:'w5',title:'早市的三十分钟',tag:'纪实',img:'https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=600&q=70',alt:'清晨街头早市摊主忙碌的纪实摄影影像',desc:'固定一个摊位区域连续记录，把焦距锁在35mm，靠走位而不是变焦完成取景。',author:'周桑',city:'西安',likes:67},
+    {id:'w6',title:'霓虹与雨后的路',tag:'城市',img:'https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=600&q=70',alt:'雨后夜晚霓虹灯倒映在城市路面上的夜景影像',desc:'雨停后十分钟地面仍湿，抬高机位压低倒影占比，让霓虹成为画面主色而不杂乱。',author:'李聿白',city:'重庆',likes:143},
+    {id:'w7',title:'窗边的自然光练习',tag:'人像',img:'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=70',alt:'靠窗自然光下拍摄的人物半身人像作品',desc:'只靠一扇北向窗，人物与墙面保持一臂距离，光比自然过渡，后期几乎不需要修饰。',author:'温荔',city:'杭州',likes:88},
+    {id:'w8',title:'玻璃幕墙里的天空',tag:'建筑',img:'https://images.unsplash.com/photo-1449034446853-66c86144b0ad?auto=format&fit=crop&w=600&q=70',alt:'玻璃幕墙反射蓝天白云的现代建筑摄影作品',desc:'仰拍时注意垂直线的校正，保留少量云层作为负空间，让反射成为画面的第二主体。',author:'郑衍',city:'上海',likes:59}
+  ];
+
+  var newsList = [
+    {date:'2026-12-01',title:'冬季长光照：为什么你该把拍摄时间提前到下午三点',img:'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=500&q=70',alt:'冬季午后低角度阳光照射原野的风光影像',text:'冬季太阳高度角低，暖调持续时间更长，但阴影转折也更快。本期编辑部的建议是：把测光点固定在受光面，预留至少半小时的等待余量，避免光线爬升阶段手忙脚乱。'},
+    {date:'2026-11-26',title:'一支定焦走完一整天：35mm 的城市记录逻辑',img:'https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=500&q=70',alt:'定焦镜头特写与城市背景的静物摄影',text:'放弃变焦之后，取景压力会转移到脚上。社区创作者在连续 30 天的实验中总结出三条经验：先定站姿、再看背景边界、最后决定画面里留几个人。'},
+    {date:'2026-11-19',title:'人像补光的减法：让皮肤质感先回来',img:'https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=500&q=70',alt:'人像拍摄现场使用柔光设备补光的幕后场景',text:'把反光板从人物正前方撤到侧前方，亮度只补到阴影的可读水平，往往比一味补亮更有层次。文章附了 4 种常见角度下的示例对照。'},
+    {date:'2026-11-12',title:'拍摄前的二十分钟：一份可复用的现场准备清单',img:'https://images.unsplash.com/photo-1493863641943-9b68992a8d07?auto=format&fit=crop&w=500&q=70',alt:'摄影师在拍摄前整理器材与取景设备的准备场景',text:'检查电量与存储卡、确认机位退路、判断被摄方向的光线变化、和被摄者约定沟通方式——这四项做扎实，现场失误率会明显下降。'},
+    {date:'2026-11-05',title:'如何写一份让编辑愿意推荐的作品说明',img:'https://images.unsplash.com/photo-1503174971373-b1f69850bded?auto=format&fit=crop&w=500&q=70',alt:'书写摄影笔记与作品说明的桌面场景',text:'说明不是抒情文案。时间、地点、器材、意图与放弃项，这五个要素写清楚，作品的可读性会成倍提升，也更容易进入精选池。'},
+    {date:'2026-10-28',title:'城市专题的选题方法：从一条街到一个概念',img:'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=500&q=70',alt:'夜晚城市街区灯光与建筑组成的城市专题影像',text:'先做条件收窄，再做纵深延展。一条街可以拍四季、拍不同时段、拍不同职业的人，最后自然长出概念，而不是先想一个宏大的标题去硬凑画面。'}
+  ];
+
+  var people = [
+    {name:'林见山',role:'城市组 · 认证创作者',img:'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70',bio:'持续六年记录老城区的日常变化，习惯用自然光完成全部拍摄。',info:'累计投稿 86 组，主攻街巷与市井题材；代表系列《三米巷口》曾获年度社区推荐。'},
+    {name:'苏念',role:'人像组 · 认证创作者',img:'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70',bio:'关注人物状态而非造型，擅长在简单背景里做出层次。',info:'累计投稿 54 组，偏好 50mm 定焦与窗边自然光；开设有新人可复用的光线练习清单。'},
+    {name:'陈屿',role:'建筑组 · 认证创作者',img:'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=200&q=70',bio:'建筑学背景，用结构与秩序的眼光拍摄城市立面。',info:'累计投稿 61 组，长期跟进同一片区的建筑更新记录；擅长几何构图与竖线校正。'},
+    {name:'何向阳',role:'风光组 · 认证创作者',img:'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70',bio:'常年往返山野，把天气窗口当成另一种构图工具。',info:'累计投稿 72 组，擅长云雾与早晚光的拍摄节奏判断，分享过完整的行程准备模板。'}
+  ];
+
+  var faqs = [
+    {q:'在 91cm 官网投稿需要付费吗？',a:'不需要。投稿、浏览与参与线上复盘均为免费。编辑部只对内容质量负责，不会以任何名义收取审核费或推广费。'},
+    {q:'作品的版权归谁？',a:'版权始终归创作者本人所有。平台仅在你授权范围内进行展示与推荐，任何人转载都需要保留署名与来源链接。'},
+    {q:'审核一般需要多长时间？',a:'平均三个工作小时内完成初审。涉及专题类、组图类作品会增加一轮复核，通常在两个工作日内给出结果。'},
+    {q:'没有专业器材可以参与吗？',a:'可以。91cm 更看重作品的完成度与说明的完整度，手机拍摄的系列记录同样可以进入精选，社区里已有不少这类案例。'},
+    {q:'如何申请成为认证创作者？',a:'累计通过审核的作品达到 10 组并完成一次线上复盘即可提交申请，编辑部会结合内容方向与更新稳定性综合评估。'}
+  ];
+
+  /* ---------- 工具 ---------- */
+  var $ = function(s,r){return (r||document).querySelector(s);};
+  var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));};
+  function toast(msg){
+    var t=$('#toast');t.textContent=msg;t.classList.add('show');
+    clearTimeout(t._t);t._t=setTimeout(function(){t.classList.remove('show');},1900);
+  }
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c];});}
+
+  /* ---------- 渲染作品 ---------- */
+  var grid=$('#workGrid');
+  var state={tag:'all',liked:{},saved:{}};
+
+  function renderWorks(){
+    var kw=($('#q').value||'').trim().toLowerCase();
+    var list=works.filter(function(w){
+      var okTag=(state.tag==='all'||w.tag===state.tag);
+      var okKw=!kw||(w.title+w.desc+w.author+w.city+w.tag).toLowerCase().indexOf(kw)>-1;
+      return okTag&&okKw;
+    });
+    if(!list.length){
+      grid.innerHTML='<div class="empty">没有找到匹配的作品。可以换个关键词，或点击「全部」查看本期精选。</div>';
+      return;
+    }
+    grid.innerHTML=list.map(function(w){
+      var liked=!!state.liked[w.id],saved=!!state.saved[w.id];
+      return '<article class="card" data-id="'+w.id+'">'+
+        '<div class="thumb"><img src="'+w.img+'" alt="'+esc(w.alt)+'" loading="lazy"><span class="badge">'+esc(w.tag)+'</span></div>'+
+        '<div class="body">'+
+          '<h3>'+esc(w.title)+'</h3>'+
+          '<p>'+esc(w.desc)+'</p>'+
+          '<div class="meta"><span>'+esc(w.author)+'</span><span>·</span><span>'+esc(w.city)+'</span></div>'+
+          '<div class="actions">'+
+            '<button class="icon-btn like'+(liked?' liked':'')+'" data-act="like" aria-pressed="'+liked+'">♥ <span>'+(w.likes+(liked?1:0))+'</span></button>'+
+            '<button class="icon-btn save'+(saved?' saved':'')+'" data-act="save" aria-pressed="'+saved+'">'+(saved?'已收藏':'收藏')+'</button>'+
+            '<button class="link-btn" data-act="copy">复制链接</button>'+
+          '</div>'+
+        '</div>'+
+      '</article>';
+    }).join('');
+  }
+
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('[data-act]');
+    if(!btn)return;
+    var card=btn.closest('.card');
+    var id=card.getAttribute('data-id');
+    var w=works.filter(function(x){return x.id===id;})[0];
+    if(!w)return;
+    var act=btn.getAttribute('data-act');
+    if(act==='like'){
+      state.liked[id]=!state.liked[id];
+      toast(state.liked[id]?'已为《'+w.title+'》点赞':'已取消点赞');
+      renderWorks();
+    }else if(act==='save'){
+      state.saved[id]=!state.saved[id];
+      toast(state.saved[id]?'已收藏《'+w.title+'》':'已取消收藏');
+      renderWorks();
+    }else if(act==='copy'){
+      var url=location.origin+location.pathname+'#works';
+      var done=function(){toast('作品链接已复制到剪贴板');};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done,function(){toast('复制失败，请手动复制地址栏链接');});
+      }else{done();}
+    }
+  });
+
+  /* ---------- 标签筛选 ---------- */
+  $('#tagBox').addEventListener('click',function(e){
+    var t=e.target.closest('.tag');
+    if(!t)return;
+    $$('.tag').forEach(function(x){x.classList.remove('on');});
+    t.classList.add('on');
+    state.tag=t.getAttribute('data-tag');
+    renderWorks();
+  });
+
+  /* ---------- 搜索 ---------- */
+  $('#searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var kw=($('#q').value||'').trim();
+    if(!kw){toast('请输入要搜索的作品关键词');return;}
+    renderWorks();
+    document.getElementById('works').scrollIntoView({behavior:'smooth'});
+    toast('已为你筛选包含「'+kw+'」的作品');
+  });
+  $('#q').addEventListener('input',function(){renderWorks();});
+
+  /* ---------- 渲染资讯 ---------- */
+  var newsBox=$('#newsList'),shown=3;
+  function renderNews(){
+    newsBox.innerHTML=newsList.slice(0,shown).map(function(n){
+      return '<article class="news-item">'+
+        '<img src="'+n.img+'" alt="'+esc(n.alt)+'" loading="lazy">'+
+        '<div><time datetime="'+n.date+'">'+n.date+'</time>'+
+        '<h3>'+esc(n.title)+'</h3><p>'+esc(n.text)+'</p></div>'+
+      '</article>';
+    }).join('');
+    $('#moreNews').style.display=shown>=newsList.length?'none':'inline-block';
+  }
+  $('#moreNews').addEventListener('click',function(){
+    shown+=2;renderNews();toast('已加载更多影像资讯');
+  });
+  renderNews();
+
+  /* ---------- 渲染创作者 ---------- */
+  var modalMask=$('#modalMask'),modalTitle=$('#modalTitle'),modalBody=$('#modalBody');
+  function openModal(title,html){
+    modalTitle.textContent=title;modalBody.innerHTML=html;
+    modalMask.classList.add('show');document.body.style.overflow='hidden';
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');document.body.style.overflow='';
+  }
+  $('#modalClose').addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  $('#people').innerHTML=people.map(function(p,i){
+    return '<article class="person">'+
+      '<img src="'+p.img+'" alt="'+esc(p.name)+'的创作者头像" loading="lazy">'+
+      '<h3>'+esc(p.name)+'</h3><div class="role">'+esc(p.role)+'</div>'+
+      '<p>'+esc(p.bio)+'</p>'+
+      '<button class="icon-btn" data-person="'+i+'">查看创作档案</button>'+
+    '</article>';
+  }).join('');
+  $('#people').addEventListener('click',function(e){
+    var b=e.target.closest('[data-person]');
+    if(!b)return;
+    var p=people[+b.getAttribute('data-person')];
+    openModal(p.name+' · 创作档案',
+      '<p><strong>身份：</strong>'+esc(p.role)+'</p>'+
+      '<p><strong>创作方向：</strong>'+esc(p.bio)+'</p>'+
+      '<p><strong>社区记录：</strong>'+esc(p.info)+'</p>'+
+      '<p>如需与创作者交流，可在投稿时注明推荐人，编辑部会协助建立联系。</p>');
+  });
+
+  /* ---------- FAQ ---------- */
+  $('#faqBox').innerHTML=faqs.map(function(f){
+    return '<div class="qa"><button type="button" aria-expanded="false">'+esc(f.q)+'<span>＋</span></button>'+
+      '<div class="ans"><p>'+esc(f.a)+'</p></div></div>';
+  }).join('');
+  $('#faqBox').addEventListener('click',function(e){
+    var btn=e.target.closest('button');
+    if(!btn)return;
+    var qa=btn.parentElement;
+    var ans=qa.querySelector('.ans');
+    var open=qa.classList.toggle('open');
+    btn.setAttribute('aria-expanded',open?'true':'false');
+    ans.style.maxHeight=open?(ans.scrollHeight+'px'):'0px';
+  });
+
+  /* ---------- 投稿表单 ---------- */
+  $('#joinForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=$('#joinEmail').value.trim();
+    if(!v||v.indexOf('@')<1){toast('请输入有效的邮箱地址');return;}
+    openModal('投稿意向已收到',
+      '<p>我们已记录你的联系方式：<strong>'+esc(v)+'</strong></p>'+
+      '<p>编辑部会在两个工作日内发送投稿指引，包含作品要求、命名规范与说明模板。请留意收件箱与垃圾邮件目录。</p>');
+    $('#joinEmail').value='';
+  });
+
+  /* ---------- 移动端导航 ---------- */
+  var burger=$('#burger'),nav=$('#mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕ 收起':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.textContent='☰ 菜单';
+    }
+  });
+
+  /* ---------- 导航高亮 + 进度条 + 回到顶部 ---------- */
+  var links=$$('nav.main a[href^="#"]');
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function onScroll(){
+    var st=window.scrollY||document.documentElement.scrollTop;
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    $('#progress').style.width=(h>0?(st/h*100):0)+'%';
+    var topBtn=$('#top');
+    if(st>420){topBtn.classList.add('show');}else{topBtn.classList.remove('show');}
+    var cur=null;
+    sections.forEach(function(s){if(s.getBoundingClientRect().top<=140){cur=s;}});
+    links.forEach(function(a){
+      a.classList.toggle('active',cur&&a.getAttribute('href')==='#'+cur.id);
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  $('#top').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* ---------- 初始化 ---------- */
+  renderWorks();
+  onScroll();
+})();
+</script>
+</body>
+</html>
